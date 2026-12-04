@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Graduación de Saúl y Marcelo: Viernes 11 de diciembre, 19:00</title>
+  <meta name="description" content="Fiesta de graduación de Saúl y Marcelo. Viernes 11 de diciembre, 19:00, Edificio Guizada, Cochabamba.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f6f0e3">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:title" content="Graduación de Saúl y Marcelo">
+  <meta property="og:description" content="Viernes 11 de diciembre, 19:00. Edificio Guizada, Cochabamba. Confirma tu asistencia.">
+  <meta property="og:url" content="https://guizadasaul.github.io/graduacion/">
+  <meta property="og:image" content="https://guizadasaul.github.io/graduacion/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Invitación a la graduación de Saúl y Marcelo. Viernes 11 de diciembre, 19:00, Edificio Guizada, Cochabamba.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="preload" href="./fonts/great-vibes-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      // El sobre solo aparece si hay movimiento permitido y no se llegó con un ancla (#confirmar…).
+      var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!quieto && (!location.hash || location.hash === '#inicio')) { d.classList.add('con-sobre'); }
+      // Si el script principal no arranca en 3 s, se quita todo lo que oculte algo: la información siempre se ve.
+      window.__arranque = setTimeout(function () { d.classList.remove('js', 'con-sobre'); }, 3000);
+      try {
+        var p = new URLSearchParams(location.search).get('para');
+        if (p) {
+          p = p.replace(/\s+/g, ' ').trim().slice(0, 40);
+          if (p) { window.__para = p; d.classList.add('con-nombre'); }
+        }
+      } catch (e) { /* sin nombre en el link */ }
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-BR7E9_Dv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-7ak35np7.css">
+</head>
+<body>
+  <svg width="0" height="0" hidden aria-hidden="true">
+    <symbol id="flor" viewBox="0 0 160 16">
+      <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+        <path d="M3 8c14-7 30-7 44 0s22 4 26 0"/>
+        <path d="M157 8c-14-7-30-7-44 0s-22 4-26 0"/>
+      </g>
+      <path fill="currentColor" d="M80 3.500l3.600 4.500-3.600 4.500-3.600-4.500z"/>
+    </symbol>
+  </svg>
+
+  <!-- Sobre de entrada: se abre solo o al tocarlo -->
+  <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir la invitación">
+    <div class="sobre__cuerpo">
+      <div class="sobre__fondo"></div>
+      <div class="sobre__carta"><b>Saúl y Marcelo</b><small>11 · XII · 2026</small></div>
+      <div class="sobre__frente"></div>
+      <div class="sobre__solapa"></div>
+      <div class="sobre__sello">S·M</div>
+    </div>
+    <p class="sobre__toca">Toca para abrir</p>
+  </div>
+
+  <div class="pagina">
+    <main>
+      <!-- Portada: todo lo esencial en la primera pantalla -->
+      <section class="portada" id="inicio">
+        <div class="marco">
+          <div class="logos" data-e style="--e:0">
+            <img src="./img/ucb.webp" width="387" height="520" alt="Escudo de la Universidad Católica Boliviana «San Pablo»">
+            <i aria-hidden="true"></i>
+            <img src="./img/univalle.webp" width="520" height="518" alt="Logotipo de la Universidad Privada del Valle">
+          </div>
+          <p class="para" data-e style="--e:1">Invitación para <strong data-para></strong></p>
+          <p class="ante mayus" data-e style="--e:2">Tenemos el agrado de invitarte a</p>
+          <p class="que" data-e style="--e:2">nuestra fiesta de graduación</p>
+          <h1 class="nombres" data-e style="--e:3"><span>Saúl</span> <span class="con">&amp;</span> <span>Marcelo</span></h1>
+          <svg class="floritura" viewBox="0 0 160 16" aria-hidden="true" data-e style="--e:4"><use href="#flor"/></svg>
+          <div class="fecha" data-e style="--e:5"><span>Viernes</span><b>11</b><span>diciembre</span></div>
+          <p class="hora" data-e style="--e:6">2026 · 19:00 horas</p>
+          <p class="lugar" data-e style="--e:6">Edificio Guizada · Cochabamba</p>
+          <a class="btn" href="#confirmar" data-e style="--e:7">Confirmar asistencia</a>
+        </div>
+      </section>
+
+      <!-- Los graduados -->
+      <section class="sec graduados" id="graduados">
+        <svg class="divisor" viewBox="0 0 160 16" aria-hidden="true" data-r><use href="#flor"/></svg>
+        <h2 class="titulo" data-r>Los graduados</h2>
+        <div class="grads">
+          <article class="grad" data-r>
+            <img class="grad__logo" src="./img/ucb.webp" width="387" height="520" alt="" loading="lazy">
+            <h3 class="grad__nombre">Saúl Ariel Guizada Aliaga</h3>
+            <p class="grad__carrera">Ingeniería de Sistemas</p>
+            <p class="grad__u">Universidad Católica Boliviana «San Pablo»</p>
+          </article>
+          <p class="grads__y" aria-hidden="true" data-r>y</p>
+          <article class="grad" data-r>
+            <img class="grad__logo" src="./img/univalle.webp" width="520" height="518" alt="" loading="lazy">
+            <h3 class="grad__nombre">Marcelo Fabián Cruz Guizada</h3>
+            <p class="grad__carrera">Ingeniería Biomédica</p>
+            <p class="grad__u">Universidad Privada del Valle</p>
+          </article>
+        </div>
+        <p class="frase" data-r>Queremos celebrarlo juntos, y contigo.</p>
+      </section>
+
+      <!-- La celebración: fecha, hora, lugar y mapa -->
+      <section class="sec celebra" id="celebracion">
+        <svg class="divisor" viewBox="0 0 160 16" aria-hidden="true" data-r><use href="#flor"/></svg>
+        <h2 class="titulo" data-r>La celebración</h2>
+        <div class="tarjeta" data-r>
+          <div class="fecha"><span>Viernes</span><b>11</b><span>diciembre</span></div>
+          <p class="hora">19:00 horas</p>
+          <p class="lugar"><strong>Edificio Guizada</strong><br>Cochabamba, Bolivia</p>
+        </div>
+        <figure class="mapa" data-r>
+          <a href="https://maps.app.goo.gl/BAPzn7bv9cWsaezUA" target="_blank" rel="noopener" aria-label="Abrir la ubicación en Google Maps">
+            <img src="./img/mapa.jpg" alt="Mapa de la zona del Edificio Guizada, en Cochabamba" width="1200" height="750" loading="lazy">
+            <span class="pin" aria-hidden="true"></span>
+          </a>
+        </figure>
+        <div class="acciones" data-r>
+          <a class="btn" href="https://maps.app.goo.gl/BAPzn7bv9cWsaezUA" target="_blank" rel="noopener">Cómo llegar</a>
+          <p class="calendario">Agregar al calendario: <a class="enlace" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Graduaci%C3%B3n+de+Sa%C3%BAl+y+Marcelo&amp;dates=20261211T230000Z%2F20261212T040000Z&amp;details=Fiesta+de+graduaci%C3%B3n+de+Sa%C3%BAl+y+Marcelo.+Vestimenta%3A+semiformal.+C%C3%B3mo+llegar%3A+https%3A%2F%2Fmaps.app.goo.gl%2FBAPzn7bv9cWsaezUA&amp;location=Edificio+Guizada%2C+Cochabamba%2C+Bolivia&amp;ctz=America%2FLa_Paz" target="_blank" rel="noopener">Google</a> · <a class="enlace" href="./evento.ics" download="graduacion-saul-y-marcelo.ics">iPhone y otros</a></p>
+        </div>
+      </section>
+
+      <!-- Vestimenta y cuenta regresiva -->
+      <section class="sec vest" id="vestimenta">
+        <svg class="divisor" viewBox="0 0 160 16" aria-hidden="true" data-r><use href="#flor"/></svg>
+        <h2 class="titulo" data-r>Vestimenta</h2>
+        <p class="vest__v" data-r>Semiformal</p>
+      </section>
+
+      <section class="sec cuenta" id="cuenta" aria-label="Cuenta regresiva">
+        <p class="cuenta__t mayus" id="cuenta-titulo">Faltan</p>
+        <div class="reloj" id="cuenta-reloj">
+          <div><b data-u="d">0</b><span>días</span></div>
+          <div><b data-u="h">00</b><span>horas</span></div>
+          <div><b data-u="m">00</b><span>min</span></div>
+          <div><b data-u="s">00</b><span>seg</span></div>
+        </div>
+      </section>
+
+      <!-- rsvp:inicio -->
+      <section class="sec confirma" id="confirmar">
+        <svg class="divisor" viewBox="0 0 160 16" aria-hidden="true" data-r><use href="#flor"/></svg>
+        <svg class="marca" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="21" pathLength="1"/><path pathLength="1" d="M14.500 24.500l6.500 6.500 12.500-13.500"/></svg>
+        <h2 class="titulo" id="rsvp-titulo" data-r>Esperamos tu confirmación</h2>
+        <p class="confirma__p" id="rsvp-ayuda" data-r>Tu respuesta nos ayuda a preparar todo.</p>
+        <form class="form" id="rsvp" action="https://script.google.com/macros/s/AKfycbzN3LA6C_cwiXK9n2jyJHXQ0FpmYwvetWPijeFYBmFioLRiGifnfmr-BltMxmj3vtkC/exec" method="post" novalidate data-r>
+          <label class="campo" for="nombre">
+            <span>Tu nombre o el de tu familia</span>
+            <input id="nombre" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="done" maxlength="60" required>
+          </label>
+          <fieldset class="sino" id="asistencia">
+            <legend class="sr">¿Vas a asistir?</legend>
+            <label><input type="radio" name="attending" value="si" checked><span>Sí, asistiré</span></label>
+            <label><input type="radio" name="attending" value="no"><span>No podré ir</span></label>
+          </fieldset>
+          <input class="hp" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" id="rsvp-enviar" type="submit">Confirmar asistencia</button>
+          <p class="form__nota" id="rsvp-estado" role="status" aria-live="polite"></p>
+          <button class="enlace form__cambiar" id="rsvp-cambiar" type="button" hidden>Cambiar mi respuesta</button>
+        </form>
+      </section>
+      <!-- rsvp:fin -->
+    </main>
+
+    <!-- Cierre -->
+    <footer class="sec cierre" id="cierre">
+      <svg class="divisor" viewBox="0 0 160 16" aria-hidden="true" data-r><use href="#flor"/></svg>
+      <h2 class="titulo" data-r>Te esperamos</h2>
+      <p class="cierre__n" data-r>Saúl y Marcelo</p>
+      <div class="cierre__logos" data-r>
+        <img src="./img/ucb.webp" width="387" height="520" alt="" loading="lazy">
+        <img src="./img/univalle.webp" width="520" height="518" alt="" loading="lazy">
+      </div>
+      <p class="cierre__d mayus" data-r>Viernes 11 de diciembre · 19:00<br>Edificio Guizada, Cochabamba, Bolivia</p>
+      <p class="cierre__legal">Mapa: © colaboradores de OpenStreetMap.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Nombre del invitado desde el link (?para=...). Se escribe como texto plano.
+    (function () {
+      if (!window.__para) { return; }
+      document.querySelectorAll('[data-para]').forEach(function (el) { el.textContent = window.__para; });
+      var campo = document.getElementById('nombre');
+      if (campo && !campo.value) { campo.value = window.__para; }
+    })();
+  </script>
+</body>
+</html>

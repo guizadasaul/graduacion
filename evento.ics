@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saul y Marcelo//Graduacion//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:graduacion-saul-marcelo-2026@guizadasaul.github.io
+DTSTAMP:20261211T230000Z
+DTSTART:20261211T230000Z
+DTEND:20261212T040000Z
+SUMMARY:Graduación de Saúl y Marcelo
+LOCATION:Edificio Guizada\, Cochabamba\, Bolivia
+GEO:-17.3929936;-66.2811563
+DESCRIPTION:Fiesta de graduación de Saúl y Marcelo. Vestimenta: semiformal. Cómo llegar: https://maps.app.goo.gl/BAPzn7bv9cWsaezUA
+URL:https://guizadasaul.github.io/graduacion/
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Hoy es la graduación de Saúl y Marcelo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

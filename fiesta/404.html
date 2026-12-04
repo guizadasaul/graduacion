@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Graduación de Saúl y Marcelo</title>
+<script>
+  // Cualquier dirección mal escrita vuelve a la invitación, conservando el nombre del invitado.
+  (function () {
+    var partes = location.pathname.split('/').filter(Boolean);
+    var base = location.hostname.indexOf('github.io') > -1 && partes.length ? '/' + partes[0] + '/' : '/';
+    location.replace(base + location.search);
+  })();
+</script>
+</head>
+<body style="margin:0;background:#f6f0e3;color:#3a342a;font:18px/1.5 Georgia,serif;padding:2rem">
+<p>Te llevamos a la invitación. Si no pasa nada, <a style="color:#8a6f33" href="./">ábrela aquí</a>.</p>
+</body>
+</html>
